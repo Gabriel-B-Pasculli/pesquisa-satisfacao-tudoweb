@@ -59,4 +59,4 @@ Para validação do sistema, foi realizado um teste com **10 entrevistados**, ga
 1. Instale o Python 3 em sua máquina  
 2. Clone este repositório:
 ```bash
-git clone https://github.com/seu-usuario/pesquisa-satisfacao-tudoweb.git
+git clone https://github.com/Gabriel-B-Pasculli/pesquisa-satisfacao-tudoweb.git
